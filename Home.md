@@ -1,1 +1,1 @@
-Welcome to the coffee_notes wiki!
+Welcome to the Coffee Notes wiki!
