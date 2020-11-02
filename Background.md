@@ -1,3 +1,7 @@
 # Background
 
-Coffee Notes is a note-taking app for users to record their opinions about different coffee roasts. Users will have the be able to write notes about the roast in general, and assign it scores for different categories. Users will also be able to link each roast to a song through the Spotify API. Coffee notes can be sorted by dates or score, and users will be able to compare their roasts in different categories through a chart feature. 
+Dropzone is a game where players direct a falling watermelon to a goal by drawing lines to control the direction that the watermelon falls in. There are jewels scattered around each level, and players can get bonus points by creating a path that directs the watermelon to these jewels along it's way to the goal. 
+
+Potential features: 
+- Trampolines for players to add along the path
+- Build your own level
