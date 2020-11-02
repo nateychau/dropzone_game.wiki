@@ -1,5 +1,5 @@
 # MVP List
-## 1. Users can create, edit, and delete new notes
-## 2. Users can attach a spotify song to each note
-## 3. Users can view all of their notes on an index page
-## 4. Some sort of graphical feature for comparing roasts ie plotting personal ratings 
+### 1. Players can direct the falling watermelon to the goal by drawing lines around the canvas. Players start the level by pressing play. 
+### 2. Add jewels to levels
+### 3. Add trampolines as an additional feature for players to add
+### 4. Build your own level
