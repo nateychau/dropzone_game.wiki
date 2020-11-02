@@ -1,1 +1,1 @@
-Welcome to the Coffee Notes wiki!
+Welcome to the Dropzone wiki!
