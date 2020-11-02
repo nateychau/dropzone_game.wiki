@@ -1,0 +1,3 @@
+# Background
+
+Coffee Notes is a note-taking app for users to record their opinions about different coffee roasts. Users will have the be able to write notes about the roast in general, and assign it scores for different categories. Users will also be able to link each roast to a song through the Spotify API. Coffee notes can be sorted by dates or score, and users will be able to compare their roasts in different categories through a chart feature. 
